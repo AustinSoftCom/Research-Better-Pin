@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Test-TLS-Pinning</string>
+    <string name="label_host">Host</string>
+    <string name="label_expected_leaf">Expected Leaf</string>
+    <string name="label_expected_root">Expected Root</string>
+    <string name="label_leaf_pin">Leaf Pin</string>
+    <string name="label_root_pin">Root Pin</string>
+    <string name="button_test">Test</string>
+    <string name="result_placeholder">Tap \'Test\' button to test</string>
+    <string name="pin_not_configured">(not configured)</string>
+</resources>

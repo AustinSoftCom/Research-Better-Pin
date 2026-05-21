@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<network-security-config>
+    <domain-config>
+        <domain includeSubdomains="false">captive.apple.com</domain>
+        <trust-anchors>
+            <certificates src="@raw/anchor_cert" />
+        </trust-anchors>
+        <pin-set>
+            <pin digest="SHA-256">xu/JpqSxg9pYQMYggn1tpZvmAfGlszMssmEs1Jt99sM=</pin>
+        </pin-set>
+    </domain-config>
+</network-security-config>

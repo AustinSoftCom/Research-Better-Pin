@@ -1,0 +1,6 @@
+.DS_Store
+Android/app/build
+Android/.gradle
+Android/.idea
+Android/gradle
+iOS/Test-TLS-Pinning.xcodeproj/xcuserdata/*.xcuserdatad

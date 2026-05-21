@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>AppTestValues</key>
+	<dict>
+		<key>Annotate</key>
+		<string>Root Only-Valid</string>
+		<key>Host</key>
+		<string>captive.apple.com</string>
+		<key>RealRoot</key>
+		<string>uUwZgwDOxcBXrQcntwu+kYFpkiVkOaezL0WYEZ3anJc=</string>
+		<key>TestLeaf</key>
+		<array/>
+		<key>TestRoot</key>
+		<string>uUwZgwDOxcBXrQcntwu+kYFpkiVkOaezL0WYEZ3anJc=</string>
+	</dict>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSPinnedDomains</key>
+		<dict>
+			<key>captive.apple.com</key>
+			<dict>
+				<key>NSIncludesSubdomains</key>
+				<false/>
+				<key>NSPinnedCAIdentities</key>
+				<array>
+					<dict>
+						<key>SPKI-SHA256-BASE64</key>
+						<string>uUwZgwDOxcBXrQcntwu+kYFpkiVkOaezL0WYEZ3anJc=</string>
+					</dict>
+				</array>
+			</dict>
+		</dict>
+	</dict>
+</dict>
+</plist>

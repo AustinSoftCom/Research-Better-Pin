@@ -1,0 +1,8 @@
+{
+    "Annotate": "Trust Anchor, Leaf Invalid",
+    "Host": "captive.apple.com",
+    "RealLeaf": "Xu/JpqSxg9pYQMYggn1tpZvmAfGlszMssmEs1Jt99sM=",
+    "TestLeaf": [
+        "xu/JpqSxg9pYQMYggn1tpZvmAfGlszMssmEs1Jt99sM="
+    ]
+}

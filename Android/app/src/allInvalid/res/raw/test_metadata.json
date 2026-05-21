@@ -1,0 +1,10 @@
+{
+    "Annotate": "Root Invalid, Leaf Invalid",
+    "Host": "captive.apple.com",
+    "RealLeaf": "Xu/JpqSxg9pYQMYggn1tpZvmAfGlszMssmEs1Jt99sM=",
+    "RealRoot": "uUwZgwDOxcBXrQcntwu+kYFpkiVkOaezL0WYEZ3anJc=",
+    "TestLeaf": [
+        "xu/JpqSxg9pYQMYggn1tpZvmAfGlszMssmEs1Jt99sM="
+    ],
+    "TestRoot": "UUwZgwDOxcBXrQcntwu+kYFpkiVkOaezL0WYEZ3anJc="
+}

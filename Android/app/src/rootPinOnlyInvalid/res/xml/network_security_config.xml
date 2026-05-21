@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<network-security-config>
+    <domain-config>
+        <domain includeSubdomains="false">captive.apple.com</domain>
+        <pin-set>
+            <pin digest="SHA-256">UUwZgwDOxcBXrQcntwu+kYFpkiVkOaezL0WYEZ3anJc=</pin>
+        </pin-set>
+    </domain-config>
+</network-security-config>
